@@ -1,0 +1,16 @@
+image-string-ocr
+Copyright [YEAR] [YOUR NAME OR ORGANIZATION]
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+NOTE: Replace the line above with your own copyright before publishing.
+
+This project depends on third-party software installed separately at runtime,
+each under its own license, including (but not limited to):
+  - OpenCV (Apache-2.0)
+  - NumPy (BSD-3-Clause)
+  - RapidOCR / rapidocr-onnxruntime (Apache-2.0) and ONNX Runtime (MIT)
+  - pytesseract (Apache-2.0) and the Tesseract OCR engine (Apache-2.0)
+  - Pillow (HPND/MIT-CMU), used only by the test-image generator
+These dependencies are not redistributed here; they are fetched by pip / the
+system package manager when you install them.

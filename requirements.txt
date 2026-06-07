@@ -1,0 +1,14 @@
+# Core dependencies (all run locally, no egress at runtime).
+# RapidOCR ships its ONNX models inside the wheel.
+opencv-python-headless
+numpy
+rapidocr-onnxruntime
+
+# Optional second engine for --vote (cross-engine consensus).
+# Also requires the Tesseract system binary:
+#   sudo apt-get install tesseract-ocr   (Debian/Kali/Ubuntu)
+#   brew install tesseract               (macOS)
+pytesseract
+
+# Only needed to run scripts/make_test_image.py for self-verification.
+pillow
